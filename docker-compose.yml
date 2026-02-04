@@ -1,0 +1,79 @@
+# =============================================================================
+# Meeting to PDD Agent - Docker Compose
+# =============================================================================
+
+version: '3.8'
+
+services:
+  meeting-to-pdd-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: meeting-to-pdd-agent:latest
+    container_name: meeting-to-pdd-agent
+    
+    environment:
+      # Azure OpenAI
+      - AZURE_OPENAI_API_KEY=${AZURE_OPENAI_API_KEY}
+      - AZURE_OPENAI_ENDPOINT=${AZURE_OPENAI_ENDPOINT}
+      - AZURE_OPENAI_DEPLOYMENT_NAME=${AZURE_OPENAI_DEPLOYMENT_NAME:-gpt-4}
+      - AZURE_OPENAI_API_VERSION=${AZURE_OPENAI_API_VERSION:-2024-02-01}
+      
+      # Google Gemini
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-1.5-flash}
+      
+      # Whisper
+      - WHISPER_MODEL=${WHISPER_MODEL:-large-v3}
+      - WHISPER_DEVICE=${WHISPER_DEVICE:-cpu}
+      - WHISPER_COMPUTE_TYPE=${WHISPER_COMPUTE_TYPE:-int8}
+      
+      # Pyannote
+      - PYANNOTE_AUTH_TOKEN=${PYANNOTE_AUTH_TOKEN}
+      
+      # Processing
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - VALIDATION_ENABLED=${VALIDATION_ENABLED:-true}
+      - INCLUDE_SCREENSHOTS=${INCLUDE_SCREENSHOTS:-true}
+      - INCLUDE_FLOWCHARTS=${INCLUDE_FLOWCHARTS:-true}
+    
+    volumes:
+      # Mount directories for input/output
+      - ./data/input:/app/data/input
+      - ./data/output:/app/data/output
+      - ./data/intermediate:/app/data/intermediate
+      - ./data/models:/app/data/models
+      - ./logs:/app/logs
+    
+    # GPU support (optional)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 8G
+        reservations:
+          cpus: '2'
+          memory: 4G
+    
+    # Restart policy
+    restart: unless-stopped
+
+  # Optional: Redis for caching
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: meeting-to-pdd-redis
+  #   volumes:
+  #     - redis-data:/data
+  #   restart: unless-stopped
+
+# volumes:
+#   redis-data:

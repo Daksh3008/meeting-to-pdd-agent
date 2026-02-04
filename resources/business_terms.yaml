@@ -1,0 +1,57 @@
+# resources/business_terms.yaml
+
+# Business terminology for entity extraction
+# Domain-specific terms commonly used in process documentation
+
+process_terms:
+  - invoice
+  - purchase order
+  - po
+  - requisition
+  - procurement
+  - accounts payable
+  - accounts receivable
+  - general ledger
+  - gl
+  - workflow
+  - approval
+  - authorization
+  - validation
+  - verification
+  - reconciliation
+
+automation_terms:
+  - bot
+  - robot
+  - automation
+  - rpa
+  - robotic process automation
+  - script
+  - macro
+  - scheduler
+  - trigger
+  - orchestration
+
+data_terms:
+  - extract
+  - transform
+  - load
+  - etl
+  - data migration
+  - data validation
+  - master data
+  - transaction data
+  - reference data
+  - metadata
+
+system_terms:
+  - interface
+  - integration
+  - api
+  - webhook
+  - batch
+  - real-time
+  - synchronous
+  - asynchronous
+  - queue
+  - message

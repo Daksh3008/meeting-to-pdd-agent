@@ -1,0 +1,58 @@
+# resources/exception_templates.yaml
+
+# Common exception handling templates
+# Predefined patterns for common exception scenarios
+
+timeout:
+  description: "Operation timed out waiting for response"
+  severity: high
+  handling_steps:
+    - "Wait 30 seconds and retry operation"
+    - "Check system status dashboard"
+    - "If persists, escalate to IT support"
+  escalation: "Contact IT Support after 3 failed retries"
+
+not_found:
+  description: "Requested record or resource not found"
+  severity: medium
+  handling_steps:
+    - "Verify search criteria are correct"
+    - "Check if record was recently created (may need sync time)"
+    - "Try alternative lookup methods"
+  escalation: "Contact data steward if record should exist"
+
+unauthorized:
+  description: "User does not have permission to perform action"
+  severity: high
+  handling_steps:
+    - "Verify user has correct role/permissions"
+    - "Check if access request is pending approval"
+    - "Document attempted action for audit"
+  escalation: "Submit access request to security team"
+
+validation_failed:
+  description: "Data validation failed"
+  severity: medium
+  handling_steps:
+    - "Review error message for specific validation failure"
+    - "Correct data according to business rules"
+    - "Resubmit after correction"
+  escalation: "Contact process owner if validation rule appears incorrect"
+
+system_error:
+  description: "Unexpected system error occurred"
+  severity: critical
+  handling_steps:
+    - "Capture error message and screenshot"
+    - "Do not retry immediately"
+    - "Check system status page for known issues"
+  escalation: "Immediately notify IT Operations"
+
+network_error:
+  description: "Network connectivity issue"
+  severity: high
+  handling_steps:
+    - "Check local network connection"
+    - "Wait 1 minute and retry"
+    - "Try alternative network if available"
+  escalation: "Contact network support if persists"

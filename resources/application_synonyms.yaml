@@ -1,0 +1,77 @@
+# resources/application_synonyms.yamlq
+
+# Application name normalization mappings
+# Maps common variations to standard names
+
+sap:
+  - sap
+  - sap erp
+  - sap s/4hana
+  - s4hana
+
+salesforce:
+  - salesforce
+  - sf
+  - sfdc
+  - sales cloud
+  - service cloud
+
+oracle:
+  - oracle
+  - oracle erp
+  - oracle cloud
+  - peoplesoft
+
+workday:
+  - workday
+  - wd
+
+servicenow:
+  - servicenow
+  - snow
+
+sharepoint:
+  - sharepoint
+  - share point
+  - sp
+
+microsoft_teams:
+  - teams
+  - microsoft teams
+  - ms teams
+
+outlook:
+  - outlook
+  - microsoft outlook
+  - email
+
+excel:
+  - excel
+  - microsoft excel
+  - spreadsheet
+
+jira:
+  - jira
+  - atlassian jira
+
+confluence:
+  - confluence
+  - atlassian confluence
+
+slack:
+  - slack
+
+aws:
+  - aws
+  - amazon web services
+  - amazon cloud
+
+azure:
+  - azure
+  - microsoft azure
+  - ms azure
+
+gcp:
+  - gcp
+  - google cloud
+  - google cloud platform

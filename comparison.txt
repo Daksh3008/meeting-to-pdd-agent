@@ -1,0 +1,231 @@
+=== GENERATED OUTPUT ===
+
+Process Definition Document
+1. Process Overview
+This process consists of 23 steps:
+
+1. Step 1
+2. Update Excel File
+3. Evaluate Outcome
+4. Check Board Login
+5. All the users
+... and 18 more steps
+
+Applications used: Excel, Autodesk, Adobe, Active Directory (AD)
+
+2. Process Flow
+Process Summary
+3. Detailed Process Steps
+Step 1: Step 1
+And based on that, it will access the portal and remove the license.
+Step 2: Update Excel File
+Whether license is removed or not.
+Instructions:
+Update the Excel file
+Step 3: Evaluate Outcome
+Yes, like failed, passed, success.
+Step 4: Check Board Login
+if board can log into the portal, download.
+Instructions:
+download
+Step 5: All the users
+All the users.
+Step 6: Download Excel File
+Once it's downloaded, it will be an Excel file.
+Step 7: Check Account Status
+Use the script to see whether that account is enabled or disabled in AD.
+Instructions:
+Use the script
+See if account is enabled or disabled
+Step 8: Remove User Account
+Based on previous actions, remove the user account from the portal.
+Instructions:
+Remove the user account from the portal
+Step 9: Then
+Step 10: Take from portal
+Instead of going to the file, we'll take from the portal.
+Instructions:
+Go to the portal
+Take required data
+Step 11: Respond to User
+Transcript: Yes, sir.
+Instructions:
+Respond with a simple acknowledgement
+Step 12: Update Excel File
+The process of updating an Excel file after a license removal.
+Instructions:
+Check if the Excel file is being maintained.
+Verify that the license removal allows updates.
+Step 13: Got it.
+Step 14: Removal
+It's a removal.
+Step 15: Select Contract
+When you select each contract, it will show the user account, which is under that contract, and see whether you can download that user's details.
+Instructions:
+Select each contract
+View user account information for each contract
+Step 16: Identify Groups
+There are different groups, like
+Step 17: Verify Excel Data
+The bot is not taking from the Excel?
+Step 18: Verify Portal
+It's directly from the portal?
+Step 19: Check Download Users from Contract
+Checking whether users can be downloaded from each contract through the portal.
+Instructions:
+Check if users can be downloaded from each contract
+Step 20: Generate Report
+It will take time to generate the report.
+Instructions:
+Wait for report generation
+Step 21: Usage
+Step 22: Even group
+Step 23: Response
+Transcript: "Okay."
+4. Application Catalog
+6. Business Rules
+Rule R001: Check if account is disabled or inactive from AD...
+Condition: Account exists in AD and is active
+Action: Enforce account status
+Rule R002: Board had to download users from portal for each c...
+Action: Download user data from portal for contracts
+Rule R003: Provide data from downloaded file, whether it's re...
+Action: Ensure downloadable data is accessible
+Rule R004: A simple acknowledgement...
+Rule R005: Only users are required....
+Action: enforce user requirement
+Rule R006: Just check only the users....
+Action: Verify user access
+
+
+=== SAMPLE OUTPUT ===
+
+Inventory Management Process using Inflow
+
+
+Process Definition Document (PDD)
+TABLE OF CONTENTS
+1. Document Control
+   1.1 Version Control
+   1.2 Document Review and Sign-Off
+2. General Process Description
+   2.1 Document Purpose
+   2.2 Process Summary
+   2.3 Data Flow & Applications
+   2.4 Inputs and Outputs
+   2.5 High-Level Process Flow
+3. Handling Events – Known, Unknown, and Other
+   3.1 Known Exceptions
+   3.2 Unknown and Other Exceptions
+4. Step-by-Step Process Documentation
+1. DOCUMENT CONTROL
+1.1 VERSION CONTROL
+
+** Only document version checkpoint when shared with a primary stakeholder. **
+1.2 DOCUMENT REVIEW AND SIGN-OFF
+2. GENERAL PROCESS DESCRIPTION
+2.1 DOCUMENT PURPOSE
+The purpose of the Process Design Document (PDD) is to capture the business-related details of the process being automated. It describes how the virtual workforce will operate. The PDD is a key input for the technical design of the solution.
+Overall, the PDD ensures:
+• Process requirements are captured in line with standards.
+• It provides information on the process flow and detailed steps.
+• Understanding of the expected results and objectives.
+2.2 PROCESS SUMMARY
+The business process discussed centers around automating invoice processing using AI. The current manual process involves receiving invoices, manually extracting data, performing quality checks, and entering the data into NetSuite, which is time-consuming and prone to errors. The proposed AI solution automates invoice intake, data extraction, and validation. Invoices are ingested via email or a portal, AI extracts relevant information such as invoice number, date, vendor, line items, and amounts. The system performs validation checks against predefined rules and master data. After validation, the extracted data is automatically pushed into NetSuite, significantly reducing manual effort and improving accuracy. The AI learns continuously from processed invoices, refining its extraction capabilities over time. A human-in-the-loop review process is available for exceptions or uncertain cases, ensuring data quality and providing feedback to the AI.
+
+2.3 DATA FLOW & APPLICATIONS
+2.3.1 APPLICATIONS INTERACTED WITH
+2.4 INPUTS AND OUTPUTS
+Inputs:
+  ➤ C:\Users\Asus\Downloads\test\PDD-Using-AI\outputs\Demo Meeting Recording-20250507_120239-Meeting Recording_transcript.txt
+
+Output:
+  ➤ (None mentioned in the provided text snippet)
+2.5 HIGH LEVEL PROCESS FLOW
+2.6 BUSINESS RULES
+N/A
+3. HANDLING EVENTS – KNOWN, UNKNOWN, AND OTHER
+There are different types of ‘Events’ that could occur within the processing, that the Bot may need to handle.
+3.1 KNOWN EXCEPTIONS
+The following table contains process exceptions that this process may encounter:
+3.2 UNKNOWN AND OTHER EXCEPTIONS
+‘Unknown Exceptions’ are exceptions that might occur during processing, that were expected and therefore not identified previously. These codes will be identified by ERROR_XYZ, and will be documented in the Technical Design Document (TDD).
+4. STEP-BY-STEP PROCESS DOCUMENTATION
+4.1 STEP-BY-STEP DESCRIPTION
+Step 1
+Step Description: Download the file daily at 8 a.m.
+Step 2
+Step Description: Download the file from the shared folder or desktop.
+Step 3
+Step Description: Save the downloaded file.
+Step 4
+Step Description: Log in to the application.
+Step 5
+Step Description: Open the downloaded file.
+Step 6
+Step Description: Go through the excel sheet one by one and enter all the details in the application.
+Step 7
+Step Description: Check the purchase order to determine if it's new.
+Substep: Go to the purchase order page and click for new purchase order.
+Step 8
+Step Description: Start with a new vendor.
+Substep: Copy the vendor name from the Excel file.
+Step 9
+Step Description: Paste the vendor name and create the vendor.
+Step 10
+Step Description: Check for attachments in the email.
+Step 11
+Step Description: Check customer name
+Step 12
+Step Description: Enter the date for the particular project.
+Step 13
+Step Description: Ensure the date is in the correct format.
+Step 14
+Step Description: Set the requester to 'inspected' and enter tomorrow's date as the inspection date.
+Step 15
+Step Description: Add remarks like 'done'.
+Step 16
+Step Description: Add products.
+Substep: Choose the first available product if not specified in the Excel file.
+Step 17
+Step Description: Add the customer.
+Substep: Go to the customer section
+Step 18
+Step Description: Copy the customer's name.
+Step 19
+Step Description: Paste and create the customer.
+Step 20
+Step Description: Create customer.
+Step 21
+Step Description: Go to the next field, which is the product.
+Step 22
+Step Description: Enter the product type.
+Substep: Usually service, but sometimes non-stocked.
+Step 23
+Step Description: Enter the name of the product.
+Step 24
+Step Description: Create the product.
+Step 25
+Step Description: Enter the product description.
+Step 26
+Step Description: Add the product description.
+Step 27
+Step Description: Enter stock transfer.
+Step 28
+Step Description: Save the description.
+Step 29
+Step Description: Go to the stock transfer option.
+Step 30
+Step Description: Select 'new' for stock transfer.
+Step 31
+Step Description: Select the stock transfer details and submit.
+Substep: Leave any non-mandatory field as is if there is no data for that field.
+
+
+=== SUMMARY ===
+Generated paragraphs: 86
+Sample paragraphs: 112
+
+=== TABLES ===
+Generated tables: 26
+Sample tables: 5
